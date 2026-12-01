@@ -1,0 +1,3 @@
+{"n":1,"t":1796143018390,"type":"server_start"}
+{"n":2,"t":1796143028960,"type":"death","name":"lucille","bot":true,"survived":10,"kills":1,"humanKills":0,"botKills":1,"maxSpeed":292,"bounces":0,"brakes":0,"killer":"wanda","killerType":"named bot","by":"bot"}
+{"type":"snap","t":1796143033390,"startedAt":1796143018387,"online":0,"rooms":1,"joins":0,"deaths":0,"leaves":0,"peakOnline":0}
