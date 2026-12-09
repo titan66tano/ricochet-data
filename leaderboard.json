@@ -26,6 +26,12 @@
   },
   {
    "name": "Gramps",
+   "survived": 476,
+   "kills": 57,
+   "t": 1796826900658
+  },
+  {
+   "name": "Gramps",
    "survived": 283,
    "kills": 53,
    "t": 1794886797460
@@ -53,12 +59,6 @@
    "survived": 268,
    "kills": 45,
    "t": 1796761311618
-  },
-  {
-   "name": "Gramps",
-   "survived": 215,
-   "kills": 40,
-   "t": 1795308532855
   }
  ],
  "time": [
@@ -67,6 +67,12 @@
    "survived": 519,
    "kills": 86,
    "t": 1794700265667
+  },
+  {
+   "name": "Gramps",
+   "survived": 476,
+   "kills": 57,
+   "t": 1796826900658
   },
   {
    "name": "Gramps",
@@ -115,12 +121,6 @@
    "survived": 283,
    "kills": 53,
    "t": 1794886797460
-  },
-  {
-   "name": "Gramps",
-   "survived": 276,
-   "kills": 30,
-   "t": 1794883657391
   }
  ]
 }
